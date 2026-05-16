@@ -1,0 +1,76 @@
+.schedule-container {
+  margin: 1rem 20%;
+  padding: 1rem;
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 1.5rem;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 4px;
+  table-layout: fixed;
+}
+
+.schedule-table th {
+  color: rgb(0, 0, 0);
+  padding: 0.75rem;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.schedule-table th .date-number {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.schedule-table .time-header {
+  width: 80px;
+}
+.schedule-table .time-cell {
+  color: #000000;
+  font-weight: bold;
+  text-align: center;
+  vertical-align: middle;
+  padding-right: 1rem;
+}
+
+.slot {
+  height: 50px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.slot.available {
+  background-color: #3c3c3c;
+}
+
+.slot.selected {
+  background-color: #ffff1b;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 255, 27, 0.5);
+}
+
+.slot.booked {
+  background-color: #252525;
+  background-image: repeating-linear-gradient(
+    30deg,
+    #b90000,
+    #b90000 5px,
+    #3f2c17 5px,
+    #3f2c17 10px
+  );
+  cursor: not-allowed;
+}
+
+.slot.booked-by-user {
+  background-color: #593333;
+  border: 2px solid #ff6b6b;
+  cursor: pointer;
+}
+
+.slot.booked-by-user:hover {
+  background-color: #c94040;
+}

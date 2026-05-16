@@ -1,0 +1,18 @@
+.custom-button-2 {
+  border-color: #ffff1b;
+  background-color: rgba(0, 0, 0, 0);
+  color: #000000;
+  border-radius: 8px;
+  padding: 0px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: #e6e600;
+  transition: color 0.3s ease;
+}
+
+.custom-button-2:hover {
+  background-color: #e6e600;
+  color: #3f2c17;
+}
